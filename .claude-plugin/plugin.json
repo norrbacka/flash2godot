@@ -1,0 +1,9 @@
+{
+  "name": "flash2godot",
+  "version": "1.0.0",
+  "description": "Skill for porting Flash/ActionScript games (SWF) to Godot 4 so they behave like the original",
+  "author": { "name": "norrbacka" },
+  "repository": "https://github.com/norrbacka/flash2godot",
+  "license": "MIT",
+  "keywords": ["flash", "actionscript", "swf", "godot", "porting", "preservation"]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "flash2godot",
+  "version": "1.0.0",
+  "description": "Skill for porting Flash/ActionScript games (SWF) to Godot 4 so they behave like the original"
+}

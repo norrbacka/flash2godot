@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "flash2godot",
+  "version": "1.0.0",
+  "description": "Skill for porting Flash/ActionScript games (SWF) to Godot 4 so they behave like the original",
+  "author": { "name": "norrbacka", "url": "https://github.com/norrbacka" },
+  "repository": "https://github.com/norrbacka/flash2godot",
+  "license": "MIT",
+  "keywords": ["flash", "actionscript", "swf", "godot", "porting", "preservation"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "flash2godot",
+  "owner": { "name": "norrbacka" },
+  "description": "Flash-to-Godot porting skill",
+  "plugins": [
+    {
+      "name": "flash2godot",
+      "source": "./",
+      "description": "Skill for porting Flash/ActionScript games (SWF) to Godot 4 so they behave like the original"
+    }
+  ]
+}
